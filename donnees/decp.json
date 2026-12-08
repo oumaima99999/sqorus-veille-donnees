@@ -2,7 +2,7 @@
  "source": "DECP consolidées (data.gouv.fr)",
  "url": "https://www.data.gouv.fr/api/1/datasets/r/11cea8e8-df3e-4ed1-932b-781e2635e432",
  "fichier_reel": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-consolidees-format-tabulaire/11cea8e8-df3e-4ed1-932b-781e2635e432/20261207-051305/decp.parquet",
- "genere_le": "2026-12-07T15:38:27+00:00",
+ "genere_le": "2026-12-08T05:07:46+00:00",
  "lignes_lues": 3410412,
  "colonnes": [
   "uid",
