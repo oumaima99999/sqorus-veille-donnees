@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-30T22:12:38+00:00",
+ "genere_le": "2026-12-31T12:27:27+00:00",
  "sources": {
   "approch": {
    "statut": "ok",
@@ -8,9 +8,9 @@
   },
   "decp": {
    "statut": "ok",
-   "lignes_lues": 3407448,
-   "resultats": 374,
-   "fichier_reel": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-consolidees-format-tabulaire/11cea8e8-df3e-4ed1-932b-781e2635e432/20261230-030849/decp.parquet"
+   "lignes_lues": 3407865,
+   "resultats": 380,
+   "fichier_reel": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-consolidees-format-tabulaire/11cea8e8-df3e-4ed1-932b-781e2635e432/20261231-031026/decp.parquet"
   }
  }
 }
